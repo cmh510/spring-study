@@ -1,0 +1,12 @@
+.gradle/
+build/
+out/
+.idea/
+*.iml
+
+# H2 데이터베이스 파일
+*.mv.db
+*.trace.db
+
+# 환경 변수
+.env
