@@ -43,6 +43,12 @@ spring-study/
 
 학습 노트는 `notes` 폴더에서 확인할 수 있습니다.
 
+## 연계 학습
+
+Spring 학습에 앞서 Java 기초 문법, 객체지향 프로그래밍, 제네릭, 컬렉션 프레임워크 등을 학습했습니다.
+
+- [Java Study](https://github.com/cmh510/java-study) - Java 기초, 객체지향 프로그래밍, 자료구조 및 컬렉션 학습
+
 ## 참고 강의
 
 - 김영한 - 스프링 입문 (인프런)
